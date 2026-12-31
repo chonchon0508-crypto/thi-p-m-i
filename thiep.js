@@ -1,7 +1,6 @@
 const $ = (selector, scope = document) => scope.querySelector(selector);
 
 const openButton = $('#openButton');
-const envelope = $('#envelope');
 const opening = $('#opening');
 const invitation = $('#invitation');
 
@@ -17,23 +16,15 @@ openButton?.addEventListener('click', () => {
   }, reducedMotion ? 30 : 2050);
 });
 
-const revealObserver = new IntersectionObserver((entries) => {
-  entries.forEach((entry) => {
-    if (entry.isIntersecting) {
-      entry.target.classList.add('visible');
-      revealObserver.unobserve(entry.target);
-    }
-  });
-}, { threshold: 0.14 });
-
-document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe(element));
-
 const target = new Date('2027-01-06T18:00:00+07:00').getTime();
 const pad = (value) => String(value).padStart(2, '0');
+let countdownEnded = false;
 
 function updateCountdown() {
+  if (countdownEnded) return;
   const remaining = target - Date.now();
   if (remaining <= 0) {
+    countdownEnded = true;
     $('#countdown').innerHTML = '<p class="countdown-ended">ĐÊM DẠ YẾN ĐÃ BẮT ĐẦU · HẸN GẶP QUÝ KHÁCH</p>';
     return;
   }
