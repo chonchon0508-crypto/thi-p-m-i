@@ -1,23 +1,204 @@
 <!doctype html>
 <html lang="vi">
-
 <head>
   <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#10110d">
-  <title>WE SLAY | Một đêm dành cho chúng ta</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#3d1115">
+  <meta name="description" content="Trân trọng kính mời quý khách đến Kim Niên – Hoàng Triều Dạ Yến | Year End Party 2026.">
+  <meta property="og:title" content="Kim Niên – Hoàng Triều Dạ Yến">
+  <meta property="og:description" content="Year End Party 2026 · 18:00 · Thứ Tư, 06.01.2027 · Bến Thời Gian">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="og-image.svg">
+  <title>Kim Niên — Hoàng Triều Dạ Yến</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link
-    href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800;900&family=Be+Vietnam+Pro:wght@400;500;600;700;800&display=swap"
-    rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Be+Vietnam+Pro:wght@300;400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <script src="thiep.jsx" defer></script>
+  <script src="thiep.js" defer></script>
 </head>
-
 <body>
-  <div id="app"></div>
-  <noscript>Hãy bật JavaScript để mở thiệp tương tác này.</noscript>
-</body>
+  <div class="paper-noise" aria-hidden="true"></div>
+  <main id="app">
+    <section class="opening" id="opening" aria-label="Phong thư mời">
+      <div class="opening-glow" aria-hidden="true"></div>
+      <div class="envelope-stage">
+        <div class="cloud cloud-a" aria-hidden="true"></div>
+        <div class="cloud cloud-b" aria-hidden="true"></div>
+        <article class="envelope" id="envelope" aria-label="Thiệp mời">
+          <div class="envelope-border" aria-hidden="true">
+            <svg viewBox="0 0 600 880" preserveAspectRatio="none"><defs><linearGradient id="envelopeFoil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8a632b"/><stop offset=".28" stop-color="#f5dfa0"/><stop offset=".52" stop-color="#b88b39"/><stop offset=".74" stop-color="#fff0bd"/><stop offset="1" stop-color="#8a632b"/></linearGradient></defs><rect x="20" y="20" width="560" height="840" rx="3"/><path d="M45 80h510M45 820h510"/></svg>
+          </div>
+          <div class="corner-ornament corner-tl" aria-hidden="true"></div>
+          <div class="corner-ornament corner-tr" aria-hidden="true"></div>
+          <div class="corner-ornament corner-bl" aria-hidden="true"></div>
+          <div class="corner-ornament corner-br" aria-hidden="true"></div>
 
+          <div class="card-inside" aria-hidden="true">
+            <div class="card-mini-border"></div>
+            <span>KIM NIÊN</span>
+            <b>HOÀNG TRIỀU DẠ YẾN</b>
+          </div>
+
+          <div class="envelope-folds" aria-hidden="true">
+            <svg viewBox="0 0 600 880" preserveAspectRatio="none">
+              <defs>
+                <linearGradient id="foldLeft" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#6b3030"/><stop offset="1" stop-color="#3d1b1b"/></linearGradient>
+                <linearGradient id="foldRight" x1="1" y1="0" x2="0" y2="1"><stop stop-color="#713131"/><stop offset="1" stop-color="#381819"/></linearGradient>
+                <linearGradient id="foldBottom" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#572425"/><stop offset="1" stop-color="#351718"/></linearGradient>
+              </defs>
+              <path d="M0 332 300 526 0 795Z" fill="url(#foldLeft)"/>
+              <path d="m600 332-300 194 300 269Z" fill="url(#foldRight)"/>
+              <path d="M0 880V778l300-252 300 252v102Z" fill="url(#foldBottom)"/>
+              <path d="m0 332 300 194 300-194M0 778l300-252 300 252" fill="none" stroke="#d4af6d" stroke-opacity=".66"/>
+            </svg>
+          </div>
+          <div class="envelope-flap"></div>
+          <div class="seal-wrap">
+            <button class="seal" id="openButton" type="button" aria-label="Mở thiệp">
+              <span class="seal-ring"></span>
+              <span class="seal-mark">K</span>
+            </button>
+            <span class="seal-caption">CHẠM ĐỂ MỞ</span>
+          </div>
+
+          <div class="envelope-copy">
+            <p>TRÂN TRỌNG KÍNH MỜI</p>
+            <div class="mini-rule"></div>
+            <h1>YEAR END<br>PARTY <em>2026</em></h1>
+          </div>
+        </article>
+
+        <svg class="lac-flight" viewBox="0 0 600 190" aria-hidden="true">
+          <defs>
+            <linearGradient id="lacGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff0bd"/><stop offset=".28" stop-color="#c69a43"/><stop offset=".55" stop-color="#f5df9f"/><stop offset=".78" stop-color="#8e6325"/><stop offset="1" stop-color="#e9c66c"/></linearGradient>
+            <linearGradient id="lacIvory" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fffdf4"/><stop offset=".55" stop-color="#ead9b3"/><stop offset="1" stop-color="#8a302c"/></linearGradient>
+          </defs>
+          <g class="crane crane-one">
+            <g class="lac-gold" transform="translate(4 23) scale(.58)">
+            <path class="bird-wing" d="M166 104C181 79 190 47 219 18c8 9 15 21 20 35 9-15 19-27 31-36 6 14 9 27 8 40 12-11 24-19 38-23 0 15-4 28-11 40 13-6 27-10 42-10-9 20-23 37-43 51-31 21-69 28-111 21Z"/>
+            <path class="bird-body" d="M128 91c30-18 71-20 106-5 17 7 27 17 28 28-15 14-38 19-67 15-27-4-48-15-67-38Z"/>
+            <path class="bird-neck" d="M164 107c-17-7-28-17-32-31-4-13 2-25 13-31 10-5 19 0 19 9 0 6-5 10-12 9 4 8 12 12 24 12l19-1"/>
+            <path class="bird-beak" d="m146 52-112-8 108 14"/>
+            <path class="bird-tail" d="M235 113c47 8 95 20 158 11l62-16-56 30c-61 21-118 9-169-11m-1-11c60 5 106 7 151-4l57-19-54 30c-52 17-104 10-153-1"/>
+            <path class="bird-legs" d="m211 124 27 34 24 4-22-10m-8-19 35 26 23-2-23-7"/>
+            <g class="wing-engraving"><path d="M190 98c28-19 48-44 62-74m-39 83c31-14 57-35 76-64m-49 73c33-8 63-24 87-47M210 55c12 4 23 11 32 22m7-42c13 5 23 14 31 27m-2-4c14 5 25 13 34 24"/><path d="M196 76c8-3 16-2 21 3 5 5 5 12 0 17-5 5-13 5-18 0-4-5-3-12 2-16 4-3 9-2 12 1m20-15c9-4 18-2 23 4 5 6 4 14-2 18-6 4-14 2-18-4-3-5-1-11 4-14"/></g>
+            <circle class="bird-eye" cx="154" cy="48" r="2.5"/>
+            </g>
+          </g>
+          <g class="crane crane-two">
+            <g class="lac-ivory" transform="translate(600 18) scale(-.58 .58)">
+            <path class="bird-wing" d="M166 104C181 79 190 47 219 18c8 9 15 21 20 35 9-15 19-27 31-36 6 14 9 27 8 40 12-11 24-19 38-23 0 15-4 28-11 40 13-6 27-10 42-10-9 20-23 37-43 51-31 21-69 28-111 21Z"/>
+            <path class="bird-body" d="M128 91c30-18 71-20 106-5 17 7 27 17 28 28-15 14-38 19-67 15-27-4-48-15-67-38Z"/>
+            <path class="bird-neck" d="M164 107c-17-7-28-17-32-31-4-13 2-25 13-31 10-5 19 0 19 9 0 6-5 10-12 9 4 8 12 12 24 12l19-1"/>
+            <path class="bird-beak" d="m146 52-112-8 108 14"/>
+            <path class="bird-tail" d="M235 113c47 8 95 20 158 11l62-16-56 30c-61 21-118 9-169-11m-1-11c60 5 106 7 151-4l57-19-54 30c-52 17-104 10-153-1"/>
+            <path class="bird-legs" d="m211 124 27 34 24 4-22-10m-8-19 35 26 23-2-23-7"/>
+            <g class="wing-engraving"><path d="M190 98c28-19 48-44 62-74m-39 83c31-14 57-35 76-64m-49 73c33-8 63-24 87-47M210 55c12 4 23 11 32 22m7-42c13 5 23 14 31 27m-2-4c14 5 25 13 34 24"/><path d="M196 76c8-3 16-2 21 3 5 5 5 12 0 17-5 5-13 5-18 0-4-5-3-12 2-16 4-3 9-2 12 1m20-15c9-4 18-2 23 4 5 6 4 14-2 18-6 4-14 2-18-4-3-5-1-11 4-14"/></g>
+            <circle class="bird-eye" cx="154" cy="48" r="2.5"/>
+            </g>
+          </g>
+        </svg>
+      </div>
+      <a class="scroll-cue" href="#invitation" aria-label="Cuộn xuống để xem toàn bộ thiệp">CUỘN XUỐNG ĐỂ TIẾP TỤC <span aria-hidden="true">↓</span></a>
+    </section>
+
+    <div class="invitation" id="invitation" aria-hidden="true">
+      <section class="hero section-pad">
+        <img class="palace-reference" src="assets/imperial-palace-reference.jpg" alt="" aria-hidden="true">
+        <div class="hero-content reveal">
+          <div class="ornament-knot" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="eyebrow">HỘI NGỘ DƯỚI ÁNH NẾN · KHÉP LẠI NĂM RỰC RỠ</p>
+          <h2><span>KIM NIÊN</span><strong>HOÀNG TRIỀU<br>DẠ YẾN</strong></h2>
+          <div class="year-line"><b></b><span>YEAR END PARTY · 2026</span><b></b></div>
+          <p class="tagline">Khép lại một năm rực rỡ<br>Khai mở một hành trình huy hoàng</p>
+        </div>
+      </section>
+
+      <section class="invitation-copy section-pad">
+        <div class="art-frame reveal">
+          <div class="frame-corners" aria-hidden="true"></div>
+          <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
+          <div class="flourish" aria-hidden="true"></div>
+          <p>Cùng hội ngộ trong một đêm dạ yến,<br>nơi những dấu ấn của năm cũ được lưu giữ<br>và những khởi đầu mới được chào đón.</p>
+          <p>Hãy cùng nhau khoác lên mình vẻ đẹp truyền thống,<br>nâng ly và lưu giữ những khoảnh khắc đáng nhớ<br>tại Year End Party 2026.</p>
+        </div>
+      </section>
+
+      <section class="details section-pad" id="details">
+        <header class="section-heading reveal"><span>THÔNG TIN DẠ YẾN</span><i></i></header>
+        <div class="detail-grid">
+          <article class="detail-card reveal">
+            <div class="detail-number">I</div>
+            <p class="label">THỜI GIAN</p>
+            <time datetime="2027-01-06T18:00:00+07:00"><strong>18:00</strong><span>Thứ Tư, ngày 06.01.2027</span></time>
+          </article>
+          <article class="detail-card reveal">
+            <div class="detail-number">II</div>
+            <p class="label">ĐỊA ĐIỂM</p>
+            <strong>Bến Thời Gian</strong>
+            <a class="text-link" href="https://benthoigian.com/" target="_blank" rel="noopener">Khám phá địa điểm <span>↗</span></a>
+          </article>
+          <article class="detail-card reveal">
+            <div class="detail-number">III</div>
+            <p class="label">DRESS CODE</p>
+            <strong>Áo Dài</strong>
+            <span>Tinh hoa nét Việt</span>
+          </article>
+        </div>
+        <button class="calendar-button reveal" id="calendarButton" type="button">
+          <span>Thêm vào lịch</span><i aria-hidden="true">＋</i>
+        </button>
+      </section>
+
+      <section class="dress section-pad">
+        <div class="dress-art reveal" aria-label="Hình minh họa silhouette áo dài">
+          <svg viewBox="0 0 420 610" role="img">
+            <defs>
+              <linearGradient id="aodaiGold" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4e4b8"/><stop offset=".45" stop-color="#b18b42"/><stop offset="1" stop-color="#d4af37"/></linearGradient>
+            </defs>
+            <ellipse cx="210" cy="584" rx="118" ry="12" fill="#1b100b" opacity=".55"/>
+            <path d="M172 76c-12 30 5 54 38 54s50-24 38-54c-8-23-68-23-76 0Z" fill="#24150f" stroke="#d4af37" stroke-width="2"/>
+            <path d="M190 121c-21 12-42 27-51 57l-31 251h204l-31-251c-9-30-30-45-51-57Z" fill="#501b20" stroke="url(#aodaiGold)" stroke-width="3"/>
+            <path d="M190 124c-18 44-4 93 20 132 24-39 38-88 20-132" fill="none" stroke="#d4af37" stroke-width="2"/>
+            <path d="M210 256v273M108 429h204" fill="none" stroke="#d4af37" stroke-width="2" opacity=".7"/>
+            <path d="M174 130c-32 28-44 67-55 116M246 130c32 28 44 67 55 116" fill="none" stroke="#d4af37" stroke-width="2"/>
+            <g fill="none" stroke="#d4af37" stroke-width="1.5" opacity=".85">
+              <path d="M139 304c38-22 76-22 142 0M129 348c48-26 102-26 162 0M118 392c52-24 132-24 184 0"/>
+              <path d="M210 261c-24 30-31 63-20 101M210 261c24 30 31 63 20 101"/>
+            </g>
+            <path d="M108 429 84 570h126l-6-441M312 429l24 141H210l6-441" fill="#501b20" stroke="#d4af37" stroke-width="3"/>
+          </svg>
+        </div>
+        <div class="dress-copy reveal">
+          <p class="eyebrow">DRESS CODE</p>
+          <h2>ÁO DÀI</h2>
+          <h3>Nét Việt trong đêm dạ yến</h3>
+          <div class="dress-rule"></div>
+          <p>Hãy khoác lên mình vẻ đẹp truyền thống,<br>để mỗi khoảnh khắc trở thành một nét chạm<br>giữa di sản và tinh thần đương đại.</p>
+        </div>
+      </section>
+
+      <section class="countdown-section section-pad">
+        <header class="section-heading reveal"><span>ĐẾN NGÀY HỘI NGỘ</span><i></i></header>
+        <div class="countdown reveal" id="countdown" aria-live="polite">
+          <div><strong id="days">00</strong><span>Ngày</span></div>
+          <b>:</b>
+          <div><strong id="hours">00</strong><span>Giờ</span></div>
+          <b>:</b>
+          <div><strong id="minutes">00</strong><span>Phút</span></div>
+          <b>:</b>
+          <div><strong id="seconds">00</strong><span>Giây</span></div>
+        </div>
+
+        <footer class="closing reveal">
+          <div class="ornament-knot small" aria-hidden="true"><i></i><i></i><i></i></div>
+          <h2>HẸN GẶP TẠI<br>ĐÊM DẠ YẾN</h2>
+          <p>Cùng lưu giữ những khoảnh khắc rực rỡ<br>và chào đón một năm mới đầy hứng khởi.</p>
+          <div class="closing-signature">KIM NIÊN · 2026</div>
+        </footer>
+      </section>
+    </div>
+  </main>
+</body>
 </html>

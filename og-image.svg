@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <defs>
+    <linearGradient id="silk" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#170b0c"/><stop offset=".52" stop-color="#56151a"/><stop offset="1" stop-color="#8a2325"/></linearGradient>
+    <linearGradient id="foil" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#936b2b"/><stop offset=".26" stop-color="#f5e3ad"/><stop offset=".5" stop-color="#b88b39"/><stop offset=".76" stop-color="#fff0bd"/><stop offset="1" stop-color="#936b2b"/></linearGradient>
+    <radialGradient id="light" cx="78%" cy="24%" r="65%"><stop stop-color="#c34832" stop-opacity=".45"/><stop offset="1" stop-color="#c34832" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#silk)"/><rect width="1200" height="630" fill="url(#light)"/>
+  <rect x="34" y="34" width="1132" height="562" fill="none" stroke="url(#foil)" stroke-opacity=".62"/>
+  <path d="M75 165c70-58 140-58 210 0m630 300c70-58 140-58 210 0" fill="none" stroke="url(#foil)" stroke-opacity=".25" stroke-width="2"/>
+  <text x="600" y="224" text-anchor="middle" fill="url(#foil)" font-size="76" font-family="Georgia,serif" letter-spacing="15">KIM NIÊN</text>
+  <text x="600" y="326" text-anchor="middle" fill="#f7e8c0" font-size="58" font-family="Georgia,serif" letter-spacing="3">HOÀNG TRIỀU DẠ YẾN</text>
+  <path d="M350 372h500" stroke="url(#foil)" stroke-opacity=".7"/>
+  <text x="600" y="430" text-anchor="middle" fill="url(#foil)" font-size="27" font-family="Arial,sans-serif" letter-spacing="8">YEAR END PARTY · 2026</text>
+  <text x="600" y="500" text-anchor="middle" fill="#f0dfba" font-size="22" font-family="Georgia,serif" letter-spacing="2">06 JANUARY 2027 · 18:00</text>
+</svg>
