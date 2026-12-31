@@ -22,9 +22,34 @@
   <main id="app">
     <section class="opening" id="opening" aria-label="Phong thư mời">
       <div class="opening-glow" aria-hidden="true"></div>
+      <svg class="cloud-art cloud-art-left" viewBox="0 0 280 150" aria-hidden="true">
+        <defs><linearGradient id="cloudFoil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b6227"/><stop offset=".38" stop-color="#f3d98c"/><stop offset=".68" stop-color="#b78a37"/><stop offset="1" stop-color="#f6e7b6"/></linearGradient></defs>
+        <g fill="none" stroke="url(#cloudFoil)" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="2" d="M12 103c24 0 32-8 32-18 0-9-7-15-15-13-8 2-9 11-3 15 5 3 10 0 10-4m11 2c6-19 19-30 35-29 14 1 22 10 19 19-3 9-14 11-19 4-3-5 1-10 6-10m-38 28c17 0 26 8 43 8 23 0 30-14 54-14 19 0 28 10 49 10 18 0 31-7 52-18"/>
+          <path stroke-width="1.25" d="M70 85c1-20 11-34 24-39 12-4 21 4 18 12-2 6-9 7-13 3m26 4c6-14 17-21 29-20 11 1 17 9 13 16-3 6-11 6-14 1m22 7c9-10 20-13 29-8 7 4 8 11 3 15-4 3-9 1-10-3m-193 41c35-10 55 4 82 4 27 0 42-10 66-10 23 0 34 9 55 8 16 0 29-5 44-12"/>
+          <path stroke-width="1" d="M237 50c-8-8-8-18 0-24 7-5 17-2 18 6 1 6-5 10-10 7m-206 5c-4-8-1-15 6-17 6-2 12 2 11 7-1 4-5 6-8 3"/>
+          <path stroke-width="1.1" d="m220 111 5 5 5-5-5-5zM62 48l4 4 4-4-4-4z"/>
+        </g>
+      </svg>
+      <svg class="cloud-art cloud-art-right" viewBox="0 0 280 150" aria-hidden="true">
+        <defs><linearGradient id="cloudFoilRight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b6227"/><stop offset=".38" stop-color="#f3d98c"/><stop offset=".68" stop-color="#b78a37"/><stop offset="1" stop-color="#f6e7b6"/></linearGradient></defs>
+        <g fill="none" stroke="url(#cloudFoilRight)" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="2" d="M12 103c24 0 32-8 32-18 0-9-7-15-15-13-8 2-9 11-3 15 5 3 10 0 10-4m11 2c6-19 19-30 35-29 14 1 22 10 19 19-3 9-14 11-19 4-3-5 1-10 6-10m-38 28c17 0 26 8 43 8 23 0 30-14 54-14 19 0 28 10 49 10 18 0 31-7 52-18"/>
+          <path stroke-width="1.25" d="M70 85c1-20 11-34 24-39 12-4 21 4 18 12-2 6-9 7-13 3m26 4c6-14 17-21 29-20 11 1 17 9 13 16-3 6-11 6-14 1m22 7c9-10 20-13 29-8 7 4 8 11 3 15-4 3-9 1-10-3m-193 41c35-10 55 4 82 4 27 0 42-10 66-10 23 0 34 9 55 8 16 0 29-5 44-12"/>
+          <path stroke-width="1" d="M237 50c-8-8-8-18 0-24 7-5 17-2 18 6 1 6-5 10-10 7m-206 5c-4-8-1-15 6-17 6-2 12 2 11 7-1 4-5 6-8 3"/>
+          <path stroke-width="1.1" d="m220 111 5 5 5-5-5-5zM62 48l4 4 4-4-4-4z"/>
+        </g>
+      </svg>
+      <svg class="cloud-art cloud-art-lower" viewBox="0 0 280 150" aria-hidden="true">
+        <defs><linearGradient id="cloudFoilLower" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8b6227"/><stop offset=".38" stop-color="#f3d98c"/><stop offset=".68" stop-color="#b78a37"/><stop offset="1" stop-color="#f6e7b6"/></linearGradient></defs>
+        <g fill="none" stroke="url(#cloudFoilLower)" stroke-linecap="round" stroke-linejoin="round">
+          <path stroke-width="2" d="M12 103c24 0 32-8 32-18 0-9-7-15-15-13-8 2-9 11-3 15 5 3 10 0 10-4m11 2c6-19 19-30 35-29 14 1 22 10 19 19-3 9-14 11-19 4-3-5 1-10 6-10m-38 28c17 0 26 8 43 8 23 0 30-14 54-14 19 0 28 10 49 10 18 0 31-7 52-18"/>
+          <path stroke-width="1.25" d="M70 85c1-20 11-34 24-39 12-4 21 4 18 12-2 6-9 7-13 3m26 4c6-14 17-21 29-20 11 1 17 9 13 16-3 6-11 6-14 1m22 7c9-10 20-13 29-8 7 4 8 11 3 15-4 3-9 1-10-3m-193 41c35-10 55 4 82 4 27 0 42-10 66-10 23 0 34 9 55 8 16 0 29-5 44-12"/>
+          <path stroke-width="1" d="M237 50c-8-8-8-18 0-24 7-5 17-2 18 6 1 6-5 10-10 7m-206 5c-4-8-1-15 6-17 6-2 12 2 11 7-1 4-5 6-8 3"/>
+          <path stroke-width="1.1" d="m220 111 5 5 5-5-5-5zM62 48l4 4 4-4-4-4z"/>
+        </g>
+      </svg>
       <div class="envelope-stage">
-        <div class="cloud cloud-a" aria-hidden="true"></div>
-        <div class="cloud cloud-b" aria-hidden="true"></div>
         <article class="envelope" id="envelope" aria-label="Thiệp mời">
           <div class="envelope-border" aria-hidden="true">
             <svg viewBox="0 0 600 880" preserveAspectRatio="none"><defs><linearGradient id="envelopeFoil" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8a632b"/><stop offset=".28" stop-color="#f5dfa0"/><stop offset=".52" stop-color="#b88b39"/><stop offset=".74" stop-color="#fff0bd"/><stop offset="1" stop-color="#8a632b"/></linearGradient></defs><rect x="20" y="20" width="560" height="840" rx="3"/><path d="M45 80h510M45 820h510"/></svg>
@@ -117,12 +142,30 @@
       </section>
 
       <section class="invitation-copy section-pad">
+        <svg class="copy-cloud copy-cloud-left" viewBox="0 0 300 140" aria-hidden="true">
+          <defs><linearGradient id="copyCloudGoldLeft" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b6f2d"/><stop offset=".45" stop-color="#f2d88b"/><stop offset="1" stop-color="#ad7d32"/></linearGradient></defs>
+          <g fill="none" stroke="url(#copyCloudGoldLeft)" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke-width="2.4" d="M12 94h45c18 0 27-9 25-20-1-9-10-14-17-10-7 3-7 12-1 15 5 2 9-1 9-5m6-3c6-22 20-34 37-31 14 2 20 13 14 21-5 7-14 7-17 0-2-5 2-9 7-8m-91 46c30-8 48 6 72 6 27 0 40-14 65-14 20 0 30 10 51 9 17-1 29-8 49-18"/>
+            <path stroke-width="1.35" d="M105 68c0-17 10-31 22-34 11-3 18 5 15 12-2 5-8 6-11 2m24 17c6-15 17-23 29-21 10 2 14 10 10 16-3 5-10 5-12 0m-98 54c32-9 47 3 71 3 27 0 43-11 63-10 16 1 27 8 44 5"/>
+            <path stroke-width="1" d="m241 49 5 5 5-5-5-5zM58 48l4 4 4-4-4-4z"/>
+          </g>
+        </svg>
+        <svg class="copy-cloud copy-cloud-right" viewBox="0 0 300 140" aria-hidden="true">
+          <defs><linearGradient id="copyCloudGoldRight" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#9b6f2d"/><stop offset=".45" stop-color="#f2d88b"/><stop offset="1" stop-color="#ad7d32"/></linearGradient></defs>
+          <g fill="none" stroke="url(#copyCloudGoldRight)" stroke-linecap="round" stroke-linejoin="round">
+            <path stroke-width="2.4" d="M12 94h45c18 0 27-9 25-20-1-9-10-14-17-10-7 3-7 12-1 15 5 2 9-1 9-5m6-3c6-22 20-34 37-31 14 2 20 13 14 21-5 7-14 7-17 0-2-5 2-9 7-8m-91 46c30-8 48 6 72 6 27 0 40-14 65-14 20 0 30 10 51 9 17-1 29-8 49-18"/>
+            <path stroke-width="1.35" d="M105 68c0-17 10-31 22-34 11-3 18 5 15 12-2 5-8 6-11 2m24 17c6-15 17-23 29-21 10 2 14 10 10 16-3 5-10 5-12 0m-98 54c32-9 47 3 71 3 27 0 43-11 63-10 16 1 27 8 44 5"/>
+            <path stroke-width="1" d="m241 49 5 5 5-5-5-5zM58 48l4 4 4-4-4-4z"/>
+          </g>
+        </svg>
         <div class="art-frame reveal">
           <div class="frame-corners" aria-hidden="true"></div>
+          <div class="frame-seal" aria-hidden="true"><span>K</span></div>
           <p class="eyebrow">TRÂN TRỌNG KÍNH MỜI</p>
           <div class="flourish" aria-hidden="true"></div>
           <p>Cùng hội ngộ trong một đêm dạ yến,<br>nơi những dấu ấn của năm cũ được lưu giữ<br>và những khởi đầu mới được chào đón.</p>
           <p>Hãy cùng nhau khoác lên mình vẻ đẹp truyền thống,<br>nâng ly và lưu giữ những khoảnh khắc đáng nhớ<br>tại Year End Party 2026.</p>
+          <div class="frame-signature">KIM NIÊN <i></i> HOÀNG TRIỀU DẠ YẾN</div>
         </div>
       </section>
 

@@ -30,10 +30,13 @@ document.querySelectorAll('.reveal').forEach((element) => revealObserver.observe
 
 const target = new Date('2027-01-06T18:00:00+07:00').getTime();
 const pad = (value) => String(value).padStart(2, '0');
+let countdownEnded = false;
 
 function updateCountdown() {
+  if (countdownEnded) return;
   const remaining = target - Date.now();
   if (remaining <= 0) {
+    countdownEnded = true;
     $('#countdown').innerHTML = '<p class="countdown-ended">ĐÊM DẠ YẾN ĐÃ BẮT ĐẦU · HẸN GẶP QUÝ KHÁCH</p>';
     return;
   }
